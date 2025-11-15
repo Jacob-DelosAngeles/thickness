@@ -1,5 +1,5 @@
 import streamlit as st
 
-st.title('🎈 App Name')
+st.title('Thickness Design')
 
-st.write('Hello world!')
+st.write('This app will compute for pavement thickness from ESAL!')
